@@ -25,4 +25,4 @@ I direct AI coding tools (Claude Code, GitHub Copilot) to build working software
 - B.Comm, Management and Legal Studies, MacEwan University.
 - Working toward Claude Certified Developer – Professional and Claude Certified Architect – Professional.
 
-[LinkedIn](#) <!-- add link -->
+[LinkedIn](https://www.linkedin.com/in/lukas-bateman-05bb78221/)
