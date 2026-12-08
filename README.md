@@ -16,7 +16,7 @@ I direct AI coding tools (Claude Code, GitHub Copilot) to build working software
 
 - **Inspection and maintenance platform:** digital inspections, automatic tenant-ready reports and maintenance tasks (Claude Code, Supabase, Netlify). Live in one market when I left.
 - **Tenant RAG assistant:** answers over live tenant records, used daily by site managers, with human review.
-- **Microsoft 365:** rolled out Teams and Microsoft 365 Copilot; built SharePoint libraries, Power Automate flows, Power Apps and Copilot Studio agents; moved a company onto Microsoft 365.
+- **Microsoft 365:** rolled out Teams and Microsoft 365 Copilot; built SharePoint libraries, Power Automate flows, Power Apps and Copilot Studio agents; moved a company's files into SharePoint and OneDrive and set up Teams.
 - **Enablement:** role-based training, guides and prompt templates, a help channel, and reporting to leadership.
 
 ## Also
