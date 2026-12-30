@@ -2,7 +2,7 @@
 
 Operations manager turned AI adoption lead, based in Edmonton. I've run property portfolios and led AI rollouts on the Microsoft 365 stack and Claude: finding the use cases, building the tools, training the people who use them, and reporting what actually changed.
 
-I direct AI coding tools (Claude Code, GitHub Copilot) to build working software, and I'm upfront about that. My part is the problem, the spec, the guardrails, the tests and the judgment calls.
+I direct AI coding tools (Claude Code, GitHub Copilot) to build working software, and I'm upfront about that. Claude Code built the two live demos below at my direction.
 
 ## Demos
 
